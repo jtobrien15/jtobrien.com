@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>iOS CPR App – Jackson O'Brien</title>
+  <title>EvaluRate – Jackson O'Brien</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,35 +17,35 @@
     </nav>
     <div class="hero">
       <h1>EvaluRate</h1>
-      <p>An app that guides CPR practice with metronome support and Apple Watch integration.</p>
+      <p>A CPR evaluation tool built for instructors—measure compression rate, depth cadence, and pause time without taking your eyes off the student.</p>
     </div>
   </header>
 
   <main>
     <section>
       <h2>Background</h2>
-      <p>Teaching CPR for years, I noticed a consistent gap: students understood the steps but struggled to maintain the correct compression rate of 100–120 per minute under pressure. Counting in your head while managing a stressful scenario is harder than it sounds. I built this app to give providers a simple, reliable tool to practice with—and eventually lean on during real events.</p>
+      <p>After years of teaching CPR, I noticed the same gap on every test day: scoring quality compressions in real time is genuinely hard. Counting rate, eyeballing depth, watching hand placement, and tracking pause time at once means something always slips. EvaluRate is the tool I wanted as an instructor—one that handles the measurement so the instructor can focus on coaching.</p>
     </section>
 
     <section>
-      <h2>Features</h2>
-      <p>The app delivers an audible and haptic metronome locked to the AHA-recommended compression rate. A visual cue pulses in sync so users can follow along without looking away from their patient. Sessions are timed, and basic stats (compression count, elapsed time) are displayed at the end.</p>
-      <p>Apple Watch integration lets the metronome run entirely from the wrist—haptic taps keep the rescuer on rhythm hands-free, without needing to glance at a phone.</p>
+      <h2>What It Does</h2>
+      <p>The instructor taps the screen with each compression. EvaluRate measures rate against the AHA-recommended 100–120 per minute, flags drift in real time, and logs pause durations between cycles. At the end of a scenario, the app produces a clean summary the instructor can review with the student or attach to a course record.</p>
+      <p>Apple Watch integration lets the instructor score from the wrist with discreet haptic feedback—no need to hold a phone or look down mid-skill.</p>
     </section>
 
     <section>
       <h2>Built With</h2>
-      <p>The app is written in SwiftUI for the iOS interface and WatchKit for the Apple Watch companion app. Haptic feedback is handled through Core Haptics on iPhone and WKInterfaceDevice on Watch. No third-party dependencies.</p>
+      <p>Native SwiftUI on iOS with a WatchKit companion app. Haptic feedback runs through Core Haptics on iPhone and WKInterfaceDevice on Watch. Session data is stored locally—no accounts, no cloud, no third-party dependencies.</p>
     </section>
 
     <section>
       <h2>Status</h2>
-      <p>The app is functional and has been used in training sessions at Massasoit Community College. A public release is planned once a few remaining polish items are addressed. More details and screenshots to come.</p>
+      <p>EvaluRate has been used in CPR and BLS courses at Massasoit Community College and is being refined based on instructor feedback. A public release on the App Store is planned. Screenshots and a feature walkthrough will be posted here as it gets closer to launch.</p>
     </section>
   </main>
 
   <footer>
-    <p>Made with <span class="heart">♥</span> by JTOBRIEN</p>
+    <p>Made with <span class="heart">♥</span> by jtobrien</p>
     <p>&copy; 2026 Jackson O'Brien</p>
   </footer>
 </body>

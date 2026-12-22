@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LightControl – Jackson O'Brien</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">JTOBRIEN</a>
+      <a href="work.html">Work</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+    <div class="hero">
+      <h1>LightControl</h1>
+      <p>An iOS app for controlling the aftermarket LEDs on my Jeep—wirelessly, from the driver's seat or the trail.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Why Build It</h2>
+      <p>After upgrading the Jeep's exterior lighting (see the <a href="jeep-leds.html">Jeep LEDs</a> project), I wanted finer control than a row of toggle switches could give me—dimming, color shifting on the underglow, scene presets for night driving versus camp setup. The off-the-shelf controllers I tried were either clunky, ugly, or both. So I built my own.</p>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <p>The app talks to a small Bluetooth-enabled controller wired into the Jeep's auxiliary lighting circuit. From the phone, each lighting zone—rock lights, light bar, accent strips, interior—can be turned on, dimmed, or set to a preset scene. Scenes can be triggered by location or time of day.</p>
+    </section>
+
+    <section>
+      <h2>Built With</h2>
+      <p>The app is native SwiftUI, using Core Bluetooth to talk to the controller and Core Location for geofenced scene triggers. The controller itself is built around an ESP32 with a custom PCB driving MOSFET channels for each lighting zone. Everything is self-contained—no internet connection required.</p>
+    </section>
+
+    <section>
+      <h2>Status</h2>
+      <p>The current version runs reliably on my own Jeep. A cleaner v2 of the controller hardware and a polished release of the app are in progress. Photos and a parts list will be added here as the build matures.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with <span class="heart">♥</span> by jtobrien</p>
+    <p>&copy; 2026 Jackson O'Brien</p>
+  </footer>
+</body>
+</html>
